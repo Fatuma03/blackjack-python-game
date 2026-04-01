@@ -4,17 +4,17 @@ A simple command-line Blackjack game built with Python.
 
 This project was created to practice Python fundamentals such as:
 
--functions
--loops
--conditionals
--list
--user input
--basic game logic
+- functions
+- loops
+- conditionals
+- lists
+- user input
+- basic game logic
 
-## Features 
+## Features
 
 - Deals random cards to the player and computer
-- calculates scores automatically
+- Calculates scores automatically
 - Handles Blackjack correctly
 - Adjusts Ace value from 11 to 1 when needed
 - Lets the player choose to hit or pass
@@ -25,55 +25,63 @@ This project was created to practice Python fundamentals such as:
 
 - Both the player and computer start with 2 cards
 - The player can choose to:
-	- type 'y' to draw another card
-	- type 'n' to pass
-- A Blackjack is represented by a score of '0'
+  - type `y` to draw another card
+  - type `n` to pass
+- A Blackjack is represented by a score of `0`
 - If a player goes over 21, they lose
 - The computer keeps drawing until its score is at least 17
-- Final score are compared and the winner is displayed
+- Final scores are compared and the winner is displayed
 
-##Project Files
+## Project Files
 
-- 'main.py' - main game logic
-- 'art.py' - contains the game logo used in the program
+- `main.py` - main game logic
+- `art.py` - contains the game logo used in the program
 
 ## How to Run
 
 1. Make sure Python is installed
 2. Download or clone this repository
-3. open the project folder in your terminal
-4. Run: 
+3. Open the project folder in your terminal
+4. Run:
 
-'''bash
+```bash
 python main.py
+```
 
-Example Output:
+## Example Output:
 
-Do you want to play a game of BlackJack? Type 'y' or 'n': y
+```text
+Do you want to play a game of Blackjack? Type 'y' or 'n': y
 
-
-.------.            _     _            _    _            _
-|A_  _ |.          | |   | |          | |  (_)          | |
-|( \/ ).-----.     | |__ | | __ _  ___| | ___  __ _  ___| | __
-| \  /|K /\  |     | '_ \| |/ _` |/ __| |/ / |/ _` |/ __| |/ /
-|  \/ | /  \ |     | |_) | | (_| | (__|   <| | (_| | (__|   <
-`-----| \  / |     |_.__/|_|\__,_|\___|_|\_\ |\__,_|\___|_|\_\\
-      |  \/ K|                            _/ |
-      `------'                           |__/
-
-Your cards: [2, 11], current score: 13
-Computer's first card: 9
-Type 'y' to get another card or 'n' to pass: y
-Your cards: [2, 11, 1], current score: 14
-Computer's first card: 9
-Type 'y' to get another card or 'n' to pass: y
-Your cards: [2, 11, 1, 2], current score: 16
-Computer's first card: 9
-Type 'y' to get another card or 'n' to pass: y
-Your cards: [2, 1, 2, 11, 1], current score: 17
+Your cards: [10, 7], current score: 17
 Computer's first card: 9
 Type 'y' to get another card or 'n' to pass: n
-Your final hand: [2, 1, 2, 11, 1], final score: 17
-Computer's final hand: [9, 10], final score: 19
-You lose!
-Do you want to play a game of BlackJack? Type 'y' or 'n':
+
+Your final hand: [10, 7], final score: 17
+Computer's final hand: [9, 8], final score: 17
+It's a draw.
+Do you want to play a game of Blackjack? Type 'y' or 'n':
+```
+
+## What I Learned
+
+Through this project, I practiced:
+
+- writing reusable functions
+- building game logic step by step
+- using loops and conditionals
+- handling special cases like Blackjack and Aces
+- improving code readability with docstrings
+
+## Future Improvements
+
+Possible future improvements include:
+
+- input validation for invalid user entries
+- better screen clearing
+- score tracking across rounds
+- using a full deck simulation
+
+## Author
+
+Fatuma Ibrahim
